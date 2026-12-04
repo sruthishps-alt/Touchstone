@@ -1,0 +1,176 @@
+{
+ "note": "diagnostics for the maintainers. The app never reads this.",
+ "built": "2026-12-04T21:57Z",
+ "build": {
+  "gh_step.py": "e712c97a32",
+  "make_desk.py": "7d973c37c9",
+  "bigmove.py": "77a718774d",
+  "verify.py": "ef16b6ccf0",
+  "feed.py": null,
+  "simulator.py": "887fe4b7fa",
+  "pricecheck.py": "7c4da1f2a1",
+  "econ.py": "58947f4fb9",
+  "news.py": "f6443e6aef",
+  ".github/workflows/step.yml": "8a225945f0"
+ },
+ "run": {
+  "stepped": "2026-12-04T21:41Z",
+  "feed": "2026-12-04T21:30Z",
+  "stall": null,
+  "price": 3784.72
+ },
+ "prices": {
+  "candles": [
+   "A S1: 236 bars folded from 1416 fives \u2014 used"
+  ],
+  "spot": [
+   "B: 3794.27",
+   "I: 3795.72",
+   "F: not asked \u2014 the other two agree (0.04% apart)",
+   "MIDDLE of 2: 3794.99"
+  ],
+  "spot_from": "B+I",
+  "src": "S1"
+ },
+ "checks": [
+  {
+   "t": 1794493800,
+   "pct": -0.88,
+   "check": {
+    "checked_at": 1794496513,
+    "ours": -0.88,
+    "tol": 0.15,
+    "A": -0.925,
+    "A_why": "ok",
+    "B": -0.883,
+    "B_why": "ok",
+    "verdict": "verified",
+    "why": "both agree: -0.93% and -0.88% against our -0.88% (allowing 0.15 on a move this size)",
+    "rule": 2
+   }
+  },
+  {
+   "t": 1794807000,
+   "pct": -0.96,
+   "check": {
+    "checked_at": 1794809655,
+    "ours": -0.96,
+    "tol": 0.15,
+    "A": -0.929,
+    "A_why": "ok",
+    "B": -0.959,
+    "B_why": "ok",
+    "verdict": "verified",
+    "why": "both agree: -0.93% and -0.96% against our -0.96% (allowing 0.15 on a move this size)",
+    "rule": 2
+   }
+  },
+  {
+   "t": 1795154400,
+   "pct": 1.02,
+   "check": {
+    "checked_at": 1795626742,
+    "ours": 1.02,
+    "tol": 0.15,
+    "A": 0.274,
+    "A_why": "ok",
+    "B": 1.022,
+    "B_why": "ok",
+    "verdict": "unknown",
+    "why": "the two sources disagree with each other (+0.27% vs +1.02%, 0.75 apart), so neither can judge us",
+    "rule": 2
+   }
+  },
+  {
+   "t": 1795186800,
+   "pct": -1.21,
+   "check": {
+    "checked_at": 1795189318,
+    "ours": -1.21,
+    "tol": 0.15,
+    "A": -1.261,
+    "A_why": "ok",
+    "B": -1.211,
+    "B_why": "ok",
+    "verdict": "verified",
+    "why": "both agree: -1.26% and -1.21% against our -1.21% (allowing 0.18 on a move this size)",
+    "rule": 2
+   }
+  },
+  {
+   "t": 1795388400,
+   "pct": 2.05,
+   "check": {
+    "checked_at": 1796421419,
+    "ours": 2.05,
+    "tol": 0.15,
+    "A": 1.335,
+    "A_why": "ok",
+    "B": 2.049,
+    "B_why": "ok",
+    "verdict": "unknown",
+    "why": "the two sources disagree with each other (+1.33% vs +2.05%, 0.71 apart), so neither can judge us",
+    "rule": 2
+   }
+  },
+  {
+   "t": 1795442400,
+   "pct": 1.91,
+   "check": {
+    "checked_at": 1796421420,
+    "ours": 1.91,
+    "tol": 0.15,
+    "A": 0.768,
+    "A_why": "ok",
+    "B": 1.913,
+    "B_why": "ok",
+    "verdict": "unknown",
+    "why": "the two sources disagree with each other (+0.77% vs +1.91%, 1.15 apart), so neither can judge us",
+    "rule": 2
+   }
+  },
+  {
+   "t": 1795626000,
+   "pct": 1.41,
+   "check": {
+    "checked_at": 1796421422,
+    "ours": 1.41,
+    "tol": 0.15,
+    "A": 1.105,
+    "A_why": "ok",
+    "B": 1.414,
+    "B_why": "ok",
+    "verdict": "unknown",
+    "why": "the two sources disagree with each other (+1.10% vs +1.41%, 0.31 apart), so neither can judge us",
+    "rule": 2
+   }
+  },
+  {
+   "t": 1796391000,
+   "pct": 2.12,
+   "check": {
+    "checked_at": 1796393636,
+    "ours": 2.12,
+    "tol": 0.15,
+    "A": 2.058,
+    "A_why": "ok",
+    "B": 2.12,
+    "B_why": "ok",
+    "verdict": "verified",
+    "why": "both agree: +2.06% and +2.12% against our +2.12% (allowing 0.32 on a move this size)",
+    "rule": 2
+   }
+  }
+ ],
+ "flows": {
+  "fetch": "cot 1061981B; etf 545419B xlsx/zip",
+  "t": "2026-12-04T02:12Z",
+  "have_data": true,
+  "macro_inputs": {
+   "real_chg": 0.12,
+   "dxy_chg_pct": 0.37,
+   "oil_chg_pct": 6.5
+  }
+ },
+ "era": 3
+}
