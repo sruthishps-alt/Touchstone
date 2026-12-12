@@ -1,0 +1,12 @@
+Touchstone measuring record — daily seal
+Zb International Co., Ltd. (Thailand)
+
+day      2026-12-03
+rows     1038
+ruleset  49db6077bd14535e
+head     7fc81cb97a75fa1805f3a771bd3d2f79c3c950ff0ca97a9e1efab26934e7541b
+
+'head' is the SHA-256 fingerprint of the newest row of
+ledger.jsonl, each row of which fingerprints the row before
+it. Verify the chain with: python3 ledger.py
+Verify this file's date with: ots verify 2026-12-03.txt.ots
