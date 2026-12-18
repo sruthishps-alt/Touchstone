@@ -1,0 +1,13 @@
+{
+ "t": "2026-12-18T21:53Z",
+ "stepped": "2026-12-18T21:41Z",
+ "prices_checked": 24332,
+ "record_rows": 1243,
+ "record_intact": true,
+ "record_since": "2026-08-16T04:55:01Z",
+ "days_sealed": 114,
+ "era_start": "2026-08-20T02:30Z",
+ "spot_sources": 3,
+ "move_checkers": 2,
+ "real_orders": 0
+}
